@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T10:13:57.916Z",
+  "generated_at": "2026-11-28T14:19:48.507Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -562,6 +562,19 @@
       "last_pushed_at": "2026-11-27T10:13:55.892Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:202": {
+      "kind": "problem",
+      "id": "202",
+      "title": "Jacobian Matrix Calculation",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/202",
+      "path": "problems/0202-jacobian-matrix-calculation",
+      "first_solved_at": "2026-11-28T14:19:47.737Z",
+      "last_pushed_at": "2026-11-28T14:19:47.737Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
