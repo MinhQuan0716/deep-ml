@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:19:48.507Z",
+  "generated_at": "2026-11-29T04:24:10.839Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -575,6 +575,19 @@
       "last_pushed_at": "2026-11-28T14:19:47.737Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:217": {
+      "kind": "problem",
+      "id": "217",
+      "title": "Derivatives of Activation Functions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/217",
+      "path": "problems/0217-derivatives-of-activation-functions",
+      "first_solved_at": "2026-11-29T04:24:10.084Z",
+      "last_pushed_at": "2026-11-29T04:24:10.084Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
