@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:24:10.839Z",
+  "generated_at": "2026-11-30T00:51:01.567Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -588,6 +588,19 @@
       "last_pushed_at": "2026-11-29T04:24:10.084Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:219": {
+      "kind": "problem",
+      "id": "219",
+      "title": "Derivative of Softmax",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/219",
+      "path": "problems/0219-derivative-of-softmax",
+      "first_solved_at": "2026-11-30T00:51:00.594Z",
+      "last_pushed_at": "2026-11-30T00:51:00.594Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
