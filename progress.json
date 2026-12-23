@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:07:16.882Z",
+  "generated_at": "2026-12-23T01:19:28.544Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -651,6 +651,17 @@
       "path": "math/0020-bayes-theorem",
       "first_solved_at": "2026-12-23T01:07:14.357Z",
       "last_pushed_at": "2026-12-23T01:07:14.357Z"
+    },
+    "math:21": {
+      "kind": "math",
+      "id": "21",
+      "title": "Common Distributions I: Bernoulli, Binomial, Uniform",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/21",
+      "path": "math/0021-common-distributions-i-bernoulli-binomial-uniform",
+      "first_solved_at": "2026-12-23T01:19:25.969Z",
+      "last_pushed_at": "2026-12-23T01:19:25.969Z"
     }
   }
 }
