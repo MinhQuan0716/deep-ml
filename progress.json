@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:00:00.944Z",
+  "generated_at": "2026-12-23T01:07:16.882Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -640,6 +640,17 @@
       "last_pushed_at": "2026-12-01T07:59:59.026Z",
       "language": "python",
       "lines": 31
+    },
+    "math:20": {
+      "kind": "math",
+      "id": "20",
+      "title": "Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/20",
+      "path": "math/0020-bayes-theorem",
+      "first_solved_at": "2026-12-23T01:07:14.357Z",
+      "last_pushed_at": "2026-12-23T01:07:14.357Z"
     }
   }
 }
