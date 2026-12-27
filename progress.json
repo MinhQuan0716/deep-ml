@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:43:06.774Z",
+  "generated_at": "2026-12-27T08:32:08.793Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -695,6 +695,19 @@
       "path": "math/0023-law-of-large-numbers-and-central-limit-theorem",
       "first_solved_at": "2026-12-27T07:43:00.755Z",
       "last_pushed_at": "2026-12-27T07:43:00.755Z"
+    },
+    "problem:168": {
+      "kind": "problem",
+      "id": "168",
+      "title": "Calculate Conditional Probability from Data",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/168",
+      "path": "problems/0168-calculate-conditional-probability-from-data",
+      "first_solved_at": "2026-12-27T08:32:02.396Z",
+      "last_pushed_at": "2026-12-27T08:32:02.396Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
