@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:34:35.728Z",
+  "generated_at": "2026-12-27T04:35:14.621Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -673,6 +673,17 @@
       "path": "math/0022-common-distributions-ii-normal-poisson-exponential",
       "first_solved_at": "2026-12-23T07:34:32.645Z",
       "last_pushed_at": "2026-12-23T07:34:32.645Z"
+    },
+    "math:36": {
+      "kind": "math",
+      "id": "36",
+      "title": "Multivariate Gaussians",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/36",
+      "path": "math/0036-multivariate-gaussians",
+      "first_solved_at": "2026-12-27T04:35:09.107Z",
+      "last_pushed_at": "2026-12-27T04:35:09.107Z"
     }
   }
 }
